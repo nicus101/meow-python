@@ -1,0 +1,4 @@
+# Rename this file to settings.toml on your CIRCUITPY drive to enable Wi-Fi RSSI radar.
+# (settings.toml is gitignored so your password won't be committed.)
+CIRCUITPY_WIFI_SSID = "YourWiFiName"
+CIRCUITPY_WIFI_PASSWORD = "YourWiFiPassword"
